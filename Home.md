@@ -1,1 +1,1 @@
-* 
+* [レビュー戦略](https://github.com/chinen-eita-FTC/flm/wiki/%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E6%88%A6%E7%95%A5)
